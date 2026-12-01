@@ -19,6 +19,8 @@ dependencies {
 
     // 이 모듈 자신의 테스트(SecurityConfigTest)에서만 필요
     testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+    // ModuleMigrationsTest에서 연결 불가 DataSource를 직접 구성하기 위해 필요(런타임엔 runtimeOnly로 충분)
+    testImplementation 'org.postgresql:postgresql'
 }
 
 tasks.named('test') {
